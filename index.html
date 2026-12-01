@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js overflow" style="background: #171717">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Fitness 365 – Gym in Kasur</title>
+    <meta name="description" content="Fitness 365 gym in Kasur. Weights, cardio machines, steam bath and sauna. Call 0321 0365365.">
+    <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+    <link rel="preload" href="assets/fonts/Poppins-400.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="assets/fonts/Poppins-700.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <script>
+      (function () {
+        // Runs before the page is drawn: marks a reload (to restore the
+        // scroll position) and starts the intro animation.
+        var h = document.documentElement;
+        try {
+          var n = performance.getEntriesByType("navigation")[0];
+          if (n && (n.type === "reload" || n.type === "back_forward") && !location.hash &&
+              +sessionStorage.getItem("gym:scroll:" + location.href) > 0) {
+            h.className += " restoring";
+            setTimeout(function () { h.classList.remove("restoring"); }, 6000);
+          }
+        } catch (e) {}
+        try {
+          if (!matchMedia("(prefers-reduced-motion: reduce)").matches) {
+            h.className += " intro";
+            setTimeout(function () { h.classList.remove("intro"); }, 6000);
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="overflow">
+
+    <!-- Intro screen (logo reveal) -->
+    <div class="introScreen" aria-hidden="true"><i class="introLayer"></i><i class="introLayer"></i><i class="introLayer"></i>
+      <div class="introLayer introDark">
+        <div class="introLogo"><svg class="logoSvg" viewBox="0 0 592 80" role="img" aria-label="Fitness 365" xmlns="http://www.w3.org/2000/svg"><text transform="translate(-3 77) skewX(-8)" fill="currentColor" font-family="Poppins, sans-serif" font-weight="700" font-size="100" letter-spacing="-2">FITNESS 365</text></svg></div>
+      </div>
+    </div>
+
+    <!-- Header and menu -->
+    <header>
+      <div class="headerOverlay"></div>
+      <div class="innerHeader">
+        <div class="menuBar"><a href="#home" title="Fitness 365" class="barItem logo"><svg class="logoSvg" viewBox="0 0 592 80" role="img" aria-label="Fitness 365" xmlns="http://www.w3.org/2000/svg"><text transform="translate(-3 77) skewX(-8)" fill="currentColor" font-family="Poppins, sans-serif" font-weight="700" font-size="100" letter-spacing="-2">FITNESS 365</text></svg></a><button type="button" class="barItem menuButton hamburgerIcon" aria-expanded="false" aria-controls="siteMenu"><span class="burger" aria-hidden="true"><i></i><i></i></span><span class="menuWord">Menu</span></button>
+          <div class="barAuth" data-blob-yellow><a class="barItem login" href="tel:+923210365365">Call</a><a class="barItem getStarted" href="#plans">Join now</a></div>
+        </div>
+        <nav class="menuPanel hamburgerMenu" id="siteMenu" aria-label="Menu">
+          <div class="panelInner">
+            <div class="panelCols">
+              <div class="panelMain">
+                <div class="panelLabel">Menu</div>
+                <ul class="menuList">
+                  <li><a class="menuLink" href="#home"><span class="title">Home</span><svg class="arrow" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 4.5l5.5 5.5-5.5 5.5" fill="none" stroke="currentColor" stroke-width="1.8" /></svg></a></li>
+                  <li><a class="menuLink" href="#about"><span class="title">About</span><svg class="arrow" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 4.5l5.5 5.5-5.5 5.5" fill="none" stroke="currentColor" stroke-width="1.8" /></svg></a></li>
+                  <li><a class="menuLink" href="#facilities"><span class="title">Facilities</span><svg class="arrow" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 4.5l5.5 5.5-5.5 5.5" fill="none" stroke="currentColor" stroke-width="1.8" /></svg></a></li>
+                  <li><a class="menuLink" href="#plans"><span class="title">Membership</span><svg class="arrow" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 4.5l5.5 5.5-5.5 5.5" fill="none" stroke="currentColor" stroke-width="1.8" /></svg></a></li>
+                  <li><a class="menuLink" href="#contact"><span class="title">Contact</span><svg class="arrow" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 4.5l5.5 5.5-5.5 5.5" fill="none" stroke="currentColor" stroke-width="1.8" /></svg></a></li>
+                </ul>
+              </div>
+              <div class="panelSide">
+                <div class="panelLabel">Inside the gym</div><a class="latestExample" href="#facilities" title="See our facilities"><span class="exampleMedia" style="--ar: 0.5625; background-image:url('assets/images/previews/weights.jpg')"><video muted playsinline loop preload="none" data-src="assets/videos/weights.mp4"></video><span class="newChip">Video</span></span><span class="exampleName">Weights area</span><span class="exampleCat">Fitness 365, Kasur</span><span class="openLink">See facilities</span></a></div>
+            </div>
+            <div class="panelBottom">
+              <div class="panelAuth" data-blob-yellow><a class="barItem login" href="tel:+923210365365">Call 0321 0365365</a><a class="barItem register" href="#plans">Join now</a></div>
+              <div class="follow"><span class="panelLabel">Contact us</span><a href="tel:+923210365365" title="Call 0321 0365365"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg></a><a href="https://www.google.com/maps/search/?api=1&amp;query=Fitness%20365%20Gym%20Kasur" target="_blank" rel="noopener" title="Find us on Google Maps"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg></a></div>
+            </div>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <div id="pageContainer" class="pageContainer transition-fade home">
+      <div class="blocks">
+        <div class="innerBlocks">
+
+          <!-- Hero: rotating words, big title and orbiting gym videos -->
+          <div class="blockContainer darkStyle" data-scroll-inview>
+            <div class="innerBlocksContainer">
+              <section class="headerHomeBlock" data-scroll-inview data-anchor="home" data-ratio="9:16">
+                <div class="decos" aria-hidden="true">
+                  <div class="deco" data-scroll-speed="-15">
+                    <div class="decoReveal" data-scroll-inview style="transition-delay:1.10s">
+                      <div class="decoFloat" style="animation-duration:7.0s;animation-delay:-2.0s"><img src="assets/images/kettlebell.svg" width="400" height="400" alt="" fetchpriority="high"></div>
+                    </div>
+                  </div>
+                  <div class="deco">
+                    <div class="decoReveal" data-scroll-inview style="transition-delay:1.22s">
+                      <div class="decoFloat" style="animation-duration:9.0s;animation-delay:-4.0s"><img src="assets/images/weight-plate.svg" width="400" height="400" alt="" fetchpriority="high"></div>
+                    </div>
+                  </div>
+                  <div class="deco">
+                    <div class="decoReveal" data-scroll-inview style="transition-delay:1.34s">
+                      <div class="decoFloat" style="animation-duration:7.0s;animation-delay:-0.0s"><img src="assets/images/dumbbell.svg" width="400" height="400" alt="" fetchpriority="high"></div>
+                    </div>
+                  </div>
+                </div>
+                <div class="titleWrapper" data-scroll-speed="-22">
+                  <div class="subtitle textTitle"> Train at Fitness 365 for <span class="ticker" data-ticker="[&quot;Everyone&quot;,&quot;Fitness&quot;,&quot;Muscle&quot;,&quot;Weight loss&quot;,&quot;Cardio&quot;,&quot;Strength&quot;]"><span class="tickerSizer" aria-hidden="true">Weight loss</span><span class="tickerWord" data-s="-3" aria-hidden="true">Muscle</span><span class="tickerWord" data-s="-2" aria-hidden="true">Weight loss</span><span class="tickerWord" data-s="-1" aria-hidden="true">Cardio</span><span class="tickerWord" data-s="0">Strength</span><span class="tickerWord" data-s="1" aria-hidden="true">Everyone</span></span></div>
+                  <h1 class="hugeTitle">Fitness<br> 365</h1>
+                </div>
+                <div class="canvas">
+                  <div class="canvasPanel"></div>
+                  <div class="rings" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+                  <div class="pivot" aria-hidden="true"></div>
+                  <div class="orbit">
+                    <span class="card big" data-x="440" data-y="39"><span class="cardMedia" style="background-image:url('assets/images/previews/weights.jpg')"><video muted playsinline loop preload="none" data-src="assets/videos/weights.mp4"></video></span></span>
+                    <span class="card small" data-x="243" data-y="290"><span class="cardMedia" style="background-image:url('assets/images/previews/sauna.jpg')"><video muted playsinline loop preload="none" data-src="assets/videos/sauna.mp4"></video></span></span>
+                    <span class="card big" data-x="-39" data-y="440"><span class="cardMedia" style="background-image:url('assets/images/previews/cardio.jpg')"><video muted playsinline loop preload="none" data-src="assets/videos/cardio.mp4"></video></span></span>
+                    <span class="card big" data-x="-339" data-y="284"><span class="cardMedia" style="background-image:url('assets/images/previews/training.jpg')"><video muted playsinline loop preload="none" data-src="assets/videos/training.mp4"></video></span></span>
+                    <span class="card small" data-x="-377" data-y="-33"><span class="cardMedia" style="background-image:url('assets/images/previews/steam-bath.jpg')"><video muted playsinline loop preload="none" data-src="assets/videos/steam-bath.mp4"></video></span></span>
+                    <span class="card big" data-x="-284" data-y="-339"><span class="cardMedia" style="background-image:url('assets/images/previews/gym-floor.jpg')"><video muted playsinline loop preload="none" data-src="assets/videos/gym-floor.mp4"></video></span></span>
+                    <span class="card small" data-x="33" data-y="-377"><span class="cardMedia" style="background-image:url('assets/images/previews/outside.jpg')"><video muted playsinline loop preload="none" data-src="assets/videos/outside.mp4"></video></span></span>
+                    <span class="card big" data-x="339" data-y="-284"><span class="cardMedia" style="background-image:url('assets/images/previews/gym-tour.jpg')"><video muted playsinline loop preload="none" data-src="assets/videos/gym-tour.mp4"></video></span></span>
+                  </div>
+                  <div class="labels" aria-hidden="true"><span class="orbitLabel" data-x="-104" data-y="-489"><span class="pill"><b>Weights</b><i>·</i><em>365</em></span></span><span class="orbitLabel" data-x="419" data-y="272"><span class="pill"><b>Sauna</b><i>·</i><em>365</em></span></span><span class="orbitLabel" data-x="-489" data-y="104"><span class="pill"><b>Cardio</b><i>·</i><em>365</em></span></span><span class="orbitLabel" data-x="203" data-y="457"><span class="pill"><b>Steam bath</b><i>·</i><em>365</em></span></span><span class="orbitLabel" data-x="-467" data-y="-179"><span class="pill"><b>Training</b><i>·</i><em>365</em></span></span></div>
+                  <div class="center">
+                    <div class="canvasLabel textTitle">Fitness 365 · Kasur</div>
+                    <h2 class="normalTitle"><span class="muted">Stronger every day.</span><br> Train with us.</h2>
+                    <div class="text">Weights, cardio machines, steam bath and sauna. Everything you need to train, in one place.</div>
+                  </div>
+                </div>
+              </section>
+
+              <!-- About -->
+              <section class="aboutBlock" data-scroll-inview data-anchor="about">
+                <div class="contentWrapper">
+                  <div class="subtitle textTitle">So what’s Fitness 365 about?</div>
+                  <h2 class="normalTitle">Well... We <span class="people" style="--n:1"><a href="#contact" class="person" style="--i:0" aria-label="Owner of Fitness 365"><img src="assets/images/people/owner.jpg" width="300" height="300" alt="Owner of Fitness 365" loading="lazy"><span class="name">Owner, Fitness 365</span></a></span> built a gym for everyone in Kasur. <span class="muted">Strength machines, free weights, cardio, a steam bath and a sauna, all under one roof.</span> Welcome to Fitness 365.</h2>
+                </div>
+              </section>
+
+              <section class="communityBlock" data-scroll-inview>
+                <div class="contentWrapper"><a class="row" href="#plans"><span class="rule" aria-hidden="true"></span><span class="inner"><span class="people" aria-hidden="true"><img src="assets/images/people/avatar-gym.jpg" width="300" height="300" alt="" loading="lazy" style="--i:0"><img src="assets/images/people/avatar-trainer.jpg" width="300" height="300" alt="" loading="lazy" style="--i:1"><img src="assets/images/people/avatar-sauna.jpg" width="300" height="300" alt="" loading="lazy" style="--i:2"></span><span class="label">Join</span><span class="text">the Fitness 365 family</span></span><span class="rule" aria-hidden="true"></span></a></div>
+              </section>
+            </div>
+          </div>
+
+          <!-- Facilities: big video and list with video strips -->
+          <div class="blockContainer halfDarkStyle" data-scroll-inview>
+            <div class="innerBlocksContainer">
+              <section class="showcaseBlock withCats" data-scroll-inview data-anchor="facilities">
+                <div class="decos" aria-hidden="true">
+                  <div class="deco">
+                    <div class="decoReveal" data-scroll-inview style="transition-delay:0.15s">
+                      <div class="decoFloat" style="animation-duration:7.0s;animation-delay:-2.0s"><img src="assets/images/medicine-ball.svg" width="400" height="400" alt="" loading="lazy"></div>
+                    </div>
+                  </div>
+                </div>
+                <div class="contentWrapper">
+                  <div class="titles">
+                    <div class="textTitle">Take a look inside.</div>
+                    <div class="textTitle">Our facilities.</div>
+                  </div>
+                  <div class="mediaWrap">
+                    <div class="mediaHolder" data-morph>
+                      <div class="background playerBackground" style="background-image: url('assets/images/previews/showcase-gym.jpg')"><video class="video playVideoOnScroll initVideoOnScroll" muted playsinline webkit-playsinline loop data-src="assets/videos/showcase-gym.mp4"></video></div>
+                    </div>
+                  </div>
+                  <div class="below">
+                    <div class="text">Weights, cardio machines, steam bath and sauna. Everything you need to train, in one place.</div>
+                    <div class="buttons"><a class="button" href="#plans" title="See membership"><span class="label">See membership</span></a></div>
+                  </div>
+                  <div class="catsEdge">
+                    <div class="halfBackground"></div>
+                  </div>
+                  <div class="categoriesBlock" data-scroll-inview>
+                    <div class="catsStick">
+                      <ul class="cats">
+                        <li style="transition-delay:0.10s"><a class="cat" data-cat="weights">Weights</a></li>
+                        <li style="transition-delay:0.16s"><a class="cat" data-cat="cardio">Cardio</a></li>
+                        <li style="transition-delay:0.22s"><a class="cat" data-cat="training">Training</a></li>
+                        <li style="transition-delay:0.28s"><a class="cat" data-cat="steam">Steam bath</a></li>
+                        <li style="transition-delay:0.34s"><a class="cat" data-cat="sauna">Sauna</a></li>
+                        <li style="transition-delay:0.40s"><a class="cat" data-cat="gym">Our gym</a></li>
+                      </ul>
+                      <div class="strip" aria-hidden="true"></div>
+                    </div>
+                    <div class="catsRunway" aria-hidden="true"></div>
+                    <!-- Videos shown next to each facility: v = video, p = poster image, r = width / height -->
+                    <script type="application/json" class="catsData">{
+                      "weights":  [{"v": "assets/videos/weights.mp4", "p": "assets/images/previews/weights.jpg", "r": "0.5625"},
+                                   {"v": "assets/videos/gym-floor.mp4", "p": "assets/images/previews/gym-floor.jpg", "r": "0.5625"},
+                                   {"v": "assets/videos/training.mp4", "p": "assets/images/previews/training.jpg", "r": "0.5625"}],
+                      "cardio":   [{"v": "assets/videos/cardio.mp4", "p": "assets/images/previews/cardio.jpg", "r": "0.5625"},
+                                   {"v": "assets/videos/gym-tour.mp4", "p": "assets/images/previews/gym-tour.jpg", "r": "0.5625"}],
+                      "training": [{"v": "assets/videos/training.mp4", "p": "assets/images/previews/training.jpg", "r": "0.5625"},
+                                   {"v": "assets/videos/weights.mp4", "p": "assets/images/previews/weights.jpg", "r": "0.5625"}],
+                      "steam":    [{"v": "assets/videos/steam-bath.mp4", "p": "assets/images/previews/steam-bath.jpg", "r": "0.5625"},
+                                   {"v": "assets/videos/gym-floor.mp4", "p": "assets/images/previews/gym-floor.jpg", "r": "0.5625"}],
+                      "sauna":    [{"v": "assets/videos/sauna.mp4", "p": "assets/images/previews/sauna.jpg", "r": "1.7778"},
+                                   {"v": "assets/videos/steam-bath.mp4", "p": "assets/images/previews/steam-bath.jpg", "r": "0.5625"}],
+                      "gym":      [{"v": "assets/videos/gym-tour.mp4", "p": "assets/images/previews/gym-tour.jpg", "r": "0.5625"},
+                                   {"v": "assets/videos/outside.mp4", "p": "assets/images/previews/outside.jpg", "r": "0.5625"},
+                                   {"v": "assets/videos/gym-floor.mp4", "p": "assets/images/previews/gym-floor.jpg", "r": "0.5625"}]
+                    }</script>
+                  </div>
+                </div>
+              </section>
+            </div>
+          </div>
+
+          <!-- How to join: three steps -->
+          <div class="blockContainer defaultStyle" data-scroll-inview>
+            <div class="innerBlocksContainer">
+              <section class="uspsBlock" data-scroll-inview data-anchor="join">
+                <div class="contentWrapper small">
+                  <div class="intro">
+                    <div class="subtitle textTitle">How to join</div>
+                    <h2 class="normalTitle">Start in three easy steps.</h2>
+                  </div>
+                  <div class="usps">
+                    <div class="usp"><span class="number purple">1</span>
+                      <div class="textTitle">Call or visit</div>
+                      <div class="text">Call 0321 0365365 or come and see us at the gym in Kasur.</div>
+                    </div>
+                    <div class="usp"><span class="number yellow">2</span>
+                      <div class="textTitle">Pick a plan</div>
+                      <div class="text">Monthly Rs 3,500, or pay for 3 months or a full year.</div>
+                    </div>
+                    <div class="usp"><span class="number green">3</span>
+                      <div class="textTitle">Start training</div>
+                      <div class="text">Get going and feel the difference.</div>
+                    </div>
+                  </div>
+                  <div class="buttons"><a class="button" href="tel:+923210365365" title="Call 0321 0365365"><span class="label">Call now</span></a></div>
+                </div>
+              </section>
+            </div>
+          </div>
+
+          <!-- Gym tour video, call row and "for everyone" list -->
+          <div class="blockContainer darkStyle" data-scroll-inview>
+            <div class="innerBlocksContainer">
+              <section class="showcaseBlock" data-scroll-inview>
+                <div class="decos" aria-hidden="true">
+                  <div class="deco">
+                    <div class="decoReveal" data-scroll-inview style="transition-delay:0.15s">
+                      <div class="decoFloat" style="animation-duration:7.0s;animation-delay:-2.0s"><img src="assets/images/weight-plate.svg" width="400" height="400" alt="" loading="lazy"></div>
+                    </div>
+                  </div>
+                </div>
+                <div class="contentWrapper">
+                  <div class="titles">
+                    <div class="textTitle">Ready to start?</div>
+                    <div class="textTitle">Come and see Fitness 365.</div>
+                  </div>
+                  <div class="mediaWrap">
+                    <div class="halfBackground"></div>
+                    <div class="mediaHolder" data-morph>
+                      <div class="background playerBackground" style="background-image: url('assets/images/previews/showcase-tour.jpg')"><video class="video playVideoOnScroll initVideoOnScroll" muted playsinline webkit-playsinline loop data-src="assets/videos/showcase-tour.mp4"></video></div>
+                    </div>
+                  </div>
+                  <div class="below">
+                    <div class="text">Walk in, look around and meet the team. We are happy to help you choose the right plan.</div>
+                    <div class="buttons"><a class="button" href="tel:+923210365365" title="Call 0321 0365365"><span class="label">Call now</span></a></div>
+                  </div>
+                </div>
+              </section>
+
+              <section class="communityBlock" data-scroll-inview>
+                <div class="contentWrapper"><a class="row" href="tel:+923210365365"><span class="rule" aria-hidden="true"></span><span class="inner"><span class="people" aria-hidden="true"><img src="assets/images/people/owner.jpg" width="300" height="300" alt="" loading="lazy" style="--i:0"><img src="assets/images/people/avatar-trainer.jpg" width="300" height="300" alt="" loading="lazy" style="--i:1"><img src="assets/images/people/avatar-gym.jpg" width="300" height="300" alt="" loading="lazy" style="--i:2"></span><span class="label">Call</span><span class="text">0321 0365365</span></span><span class="rule" aria-hidden="true"></span></a></div>
+              </section>
+
+              <section class="toolkitBlock" data-scroll-inview>
+                <div class="toolkitPin">
+                  <div class="decos" aria-hidden="true">
+                    <div class="deco">
+                      <div class="decoReveal" data-scroll-inview style="transition-delay:0.15s">
+                        <div class="decoFloat" style="animation-duration:7.0s;animation-delay:-2.0s"><img src="assets/images/jump-rope.svg" width="400" height="400" alt="" loading="lazy"></div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="contentWrapper">
+                    <div class="stage">
+                      <div class="label textTitle">Fitness 365 is for:</div>
+                      <ul class="words">
+                        <li><span>Beginners</span></li>
+                        <li><span>Students</span></li>
+                        <li><span>Working people</span></li>
+                        <li><span>Bodybuilders</span></li>
+                        <li><span>Powerlifters</span></li>
+                        <li><span>Athletes</span></li>
+                        <li><span>Weight loss</span></li>
+                        <li><span>Muscle gain</span></li>
+                        <li><span>Strength training</span></li>
+                        <li><span>Cardio lovers</span></li>
+                        <li><span>Young and old</span></li>
+                        <li><span>Friends</span></li>
+                        <li><span>Everyone in Kasur</span></li>
+                        <li><span>You!</span></li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+              </section>
+            </div>
+          </div>
+
+          <!-- Membership -->
+          <div class="blockContainer defaultStyle" data-scroll-inview>
+            <div class="innerBlocksContainer">
+              <section class="pricingBlock" data-scroll-inview data-anchor="plans">
+                <div class="decos" aria-hidden="true">
+                  <div class="deco">
+                    <div class="decoReveal" data-scroll-inview style="transition-delay:0.15s">
+                      <div class="decoFloat" style="animation-duration:7.0s;animation-delay:-2.0s"><img src="assets/images/kettlebell.svg" width="400" height="400" alt="" loading="lazy"></div>
+                    </div>
+                  </div>
+                </div>
+                <div class="contentWrapper">
+                  <div class="intro">
+                    <div class="subtitle textTitle">Membership</div>
+                    <h2 class="normalTitle">Pick a plan.<br> Start today.</h2>
+                  </div>
+                  <div class="authCards">
+                    <!-- Plans (Rs): monthly 3,500 / 3 months 10,500 / yearly 42,000.
+                         "amount" is a number and shows as "Rs 3,500"; text like "Call" is shown as it is.
+                         The first price below (inside <b data-amount>) is what shows before a plan is clicked. -->
+                    <aside class="planCard" data-card="choice" data-plans="{&quot;free&quot;:{&quot;amount&quot;:3500,&quot;per&quot;:&quot;/ month&quot;,&quot;billed&quot;:&quot;Monthly membership.&quot;},&quot;monthly&quot;:{&quot;amount&quot;:10500,&quot;per&quot;:&quot;/ 3 months&quot;,&quot;billed&quot;:&quot;3 month membership (Rs 3,500 a month).&quot;},&quot;yearly&quot;:{&quot;amount&quot;:42000,&quot;per&quot;:&quot;/ year&quot;,&quot;billed&quot;:&quot;Yearly membership (Rs 3,500 a month).&quot;}}">
+                      <div class="planToggle three" role="radiogroup" aria-label="Plan" data-active="free"><span class="pill" aria-hidden="true"></span><button type="button" role="radio" data-plan="free" aria-checked="true">Monthly</button><button type="button" role="radio" data-plan="monthly" aria-checked="false">3 Months</button><button type="button" role="radio" data-plan="yearly" aria-checked="false">Yearly</button></div>
+                      <div class="price" aria-live="polite">
+                        <p class="amount"><b data-amount>Rs 3,500</b><span data-per>/ month</span></p>
+                        <p class="billed" data-billed>Monthly membership.</p>
+                      </div>
+                      <ul class="perks">
+                        <li><svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 6.2 5 8.6l4.6-5.2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Weights and strength machines</span></li>
+                        <li><svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 6.2 5 8.6l4.6-5.2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Cardio machines</span></li>
+                        <li><svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 6.2 5 8.6l4.6-5.2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Steam bath</span></li>
+                        <li><svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 6.2 5 8.6l4.6-5.2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Sauna</span></li>
+                        <li><svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 6.2 5 8.6l4.6-5.2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Help from our team</span></li>
+                      </ul>
+                    </aside>
+                    <!-- Join box: call to join -->
+                    <div class="authForm callCard">
+                      <div class="callTitle">Join today</div>
+                      <p class="callText">Call us or visit the gym in Kasur. We are happy to help you choose a plan.</p>
+                      <a class="callNumber" href="tel:+923210365365">0321 0365365</a>
+                      <a class="button submit callNow" href="tel:+923210365365"><span class="label">Call now</span></a>
+                    </div>
+                  </div>
+                </div>
+              </section>
+            </div>
+          </div>
+
+          <!-- Footer: contact, links, logo -->
+          <footer data-scroll-inview data-anchor="contact">
+            <div class="decos" aria-hidden="true">
+              <div class="deco">
+                <div class="decoReveal" data-scroll-inview>
+                  <div class="decoFloat"><img src="assets/images/weight-plate.svg" width="400" height="400" alt="" loading="lazy"></div>
+                </div>
+              </div>
+              <div class="deco">
+                <div class="decoReveal" data-scroll-inview>
+                  <div class="decoFloat"><img src="assets/images/barbell.svg" width="400" height="400" alt="" loading="lazy"></div>
+                </div>
+              </div>
+              <div class="deco">
+                <div class="decoReveal" data-scroll-inview>
+                  <div class="decoFloat"><img src="assets/images/jump-rope.svg" width="400" height="400" alt="" loading="lazy"></div>
+                </div>
+              </div>
+            </div>
+            <div class="contentWrapper">
+              <div class="footerTop">
+                <div class="newsletter">
+                  <h2 class="normalTitle">Questions? Call us.</h2>
+                  <div class="text">Call 0321 0365365 or visit Fitness 365 in Kasur. We are happy to help.</div>
+                </div>
+                <div class="links">
+                  <div class="cols">
+                    <div class="col">
+                      <div class="textTitle">Menu</div>
+                      <ul>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#facilities">Facilities</a></li>
+                        <li><a href="#join">How to join</a></li>
+                        <li><a href="#plans">Membership</a></li>
+                      </ul>
+                    </div>
+                    <div class="col">
+                      <div class="textTitle">Contact</div>
+                      <ul>
+                        <li><a href="tel:+923210365365">0321 0365365</a></li>
+                        <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Fitness%20365%20Gym%20Kasur" target="_blank" rel="noopener">Google Maps</a></li>
+                      </ul>
+                    </div>
+                  </div>
+                  <div class="buttons"><a class="button" href="tel:+923210365365">Call now</a></div>
+                </div>
+              </div>
+              <div class="footerLogo">
+                <div class="logo"><svg class="logoSvg" viewBox="0 0 592 80" role="img" aria-label="Fitness 365" xmlns="http://www.w3.org/2000/svg"><text transform="translate(-3 77) skewX(-8)" fill="currentColor" font-family="Poppins, sans-serif" font-weight="700" font-size="100" letter-spacing="-2">FITNESS 365</text></svg></div><svg class="band" viewBox="0 0 1600 400" aria-hidden="true"><path class="bandPath" id="footerBandPath" d="M -80 104 C 10 214, 104 290, 232 286 C 620 272, 1100 132, 1680 104"/><text class="bandText" dy=".35em"><textPath href="#footerBandPath"></textPath></text><g class="bandIcons"></g></svg>
+                <!-- Moving text band: title, small picture, text -->
+                <script type="application/json" class="bandData">[
+                  {"title": "Weights", "icon": "assets/images/weight-plate.svg", "text": "Machines and free weights for every level."},
+                  {"title": "Cardio", "icon": "assets/images/kettlebell.svg", "text": "Treadmills and more to burn calories."},
+                  {"title": "Steam bath and sauna", "icon": "assets/images/medicine-ball.svg", "text": "Relax after your workout."},
+                  {"title": "Rs 3,500 a month", "icon": "assets/images/barbell.svg", "text": "Monthly membership."},
+                  {"title": "Call 0321 0365365", "icon": "assets/images/dumbbell.svg", "text": "Fitness 365, Kasur."}
+                ]</script>
+              </div>
+              <div class="bottomBar">
+                <div class="copyright">&copy; 2026 Fitness 365, Kasur</div>
+                <ul class="legal">
+                  <li><a class="tag" href="tel:+923210365365">Call</a></li>
+                  <li><a class="tag" href="https://www.google.com/maps/search/?api=1&amp;query=Fitness%20365%20Gym%20Kasur" target="_blank" rel="noopener">Map</a></li>
+                </ul>
+                <div class="credits"><a class="tag purple" href="#home">Back to top <span class="arrow" aria-hidden="true">&#8593;</span></a></div>
+              </div>
+            </div>
+          </footer>
+        </div>
+      </div>
+    </div>
+
+    <script defer src="js/libs/jquery.min.js"></script>
+    <script defer src="js/libs/swup.min.js"></script>
+    <script defer src="js/libs/swup-head-plugin.min.js"></script>
+    <script defer src="js/libs/lenis.js"></script>
+    <script defer src="js/libs/gsap.min.js"></script>
+    <script defer src="js/libs/ScrollTrigger.min.js"></script>
+    <script defer src="js/main.js"></script>
+    <script defer src="js/templates.js"></script>
+    <script defer src="js/animations.js"></script>
+  </body>
+</html>

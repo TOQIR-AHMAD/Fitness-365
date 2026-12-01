@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Medicine ball, 8 kg: red rubber with black seams -->
+  <defs>
+    <radialGradient id="ball" cx="35%" cy="30%" r="80%">
+      <stop offset="0" stop-color="#ff8a7a"/>
+      <stop offset=".25" stop-color="#ef3b2c"/>
+      <stop offset=".7" stop-color="#b3150c"/>
+      <stop offset="1" stop-color="#5c0904"/>
+    </radialGradient>
+    <pattern id="grain" width="8" height="8" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#000" opacity=".18"/>
+      <circle cx="6" cy="6" r="1.2" fill="#fff" opacity=".08"/>
+    </pattern>
+    <clipPath id="c"><circle cx="200" cy="205" r="150"/></clipPath>
+    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="7"/></filter>
+  </defs>
+  <circle cx="200" cy="205" r="150" fill="url(#ball)"/>
+  <circle cx="200" cy="205" r="150" fill="url(#grain)"/>
+  <g clip-path="url(#c)" fill="none" stroke="#141414" stroke-width="12" stroke-linecap="round">
+    <path d="M40 178 C120 240 280 240 360 178"/>
+    <path d="M236 40 C176 140 176 272 236 372"/>
+    <path d="M118 64 C82 150 90 270 152 350"/>
+  </g>
+  <circle cx="200" cy="205" r="148" fill="none" stroke="#000" stroke-width="4" opacity=".25"/>
+  <g transform="rotate(-8 200 206)">
+    <rect x="150" y="182" width="100" height="46" rx="10" fill="#141414"/>
+    <text x="200" y="215" text-anchor="middle" font-family="Arial Black, Arial, Helvetica, sans-serif" font-weight="900" font-size="26" fill="#fff">8 KG</text>
+  </g>
+  <ellipse cx="138" cy="124" rx="50" ry="26" fill="#fff" opacity=".45" transform="rotate(-38 138 124)" filter="url(#soft)"/>
+</svg>

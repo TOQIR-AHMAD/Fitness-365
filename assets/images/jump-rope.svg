@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Speed jump rope: red aluminium handles, red PVC cable -->
+  <defs>
+    <linearGradient id="alu" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6d0b0b"/>
+      <stop offset=".25" stop-color="#ff6a5c"/>
+      <stop offset=".45" stop-color="#e8261c"/>
+      <stop offset=".8" stop-color="#9c1209"/>
+      <stop offset="1" stop-color="#5a0707"/>
+    </linearGradient>
+    <linearGradient id="chrome" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6a6a6a"/>
+      <stop offset=".3" stop-color="#ffffff"/>
+      <stop offset=".55" stop-color="#a9a9a9"/>
+      <stop offset="1" stop-color="#4d4d4d"/>
+    </linearGradient>
+  </defs>
+  <path d="M100 243 C40 118 112 34 200 34 C288 34 360 118 300 243" fill="none" stroke="#9e140c" stroke-width="10" stroke-linecap="round"/>
+  <path d="M98 240 C38 116 111 31 200 31 C289 31 362 116 302 240" fill="none" stroke="#ff7a6e" stroke-width="3" stroke-linecap="round" opacity=".7"/>
+  <g transform="rotate(-18 118 300)">
+    <rect x="106" y="228" width="24" height="26" rx="6" fill="url(#chrome)"/>
+    <rect x="100" y="250" width="36" height="118" rx="18" fill="url(#alu)"/>
+    <g stroke="#3d0505" stroke-width="2" opacity=".5">
+      <line x1="101" y1="290" x2="135" y2="290"/><line x1="101" y1="302" x2="135" y2="302"/>
+      <line x1="101" y1="314" x2="135" y2="314"/><line x1="101" y1="326" x2="135" y2="326"/>
+    </g>
+    <rect x="110" y="262" width="5" height="96" rx="2.5" fill="#fff" opacity=".6"/>
+  </g>
+  <g transform="rotate(18 282 300)">
+    <rect x="270" y="228" width="24" height="26" rx="6" fill="url(#chrome)"/>
+    <rect x="264" y="250" width="36" height="118" rx="18" fill="url(#alu)"/>
+    <g stroke="#3d0505" stroke-width="2" opacity=".5">
+      <line x1="265" y1="290" x2="299" y2="290"/><line x1="265" y1="302" x2="299" y2="302"/>
+      <line x1="265" y1="314" x2="299" y2="314"/><line x1="265" y1="326" x2="299" y2="326"/>
+    </g>
+    <rect x="274" y="262" width="5" height="96" rx="2.5" fill="#fff" opacity=".6"/>
+  </g>
+</svg>
