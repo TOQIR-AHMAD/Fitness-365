@@ -699,15 +699,6 @@
     width: 3.44vw;
     height: 3.44vw;
   }
-  .planCard .planToggle.three button {
-    line-height: 1.15;
-    font-size: 3.096vw;
-  }
-  .planCard .planToggle.three button em {
-    display: block;
-    margin: .344vw 0 0;
-    font-size: 2.236vw;
-  }
 }
 
 @media all and (max-width:1080px) {

@@ -219,7 +219,7 @@
                     </div>
                     <div class="usp"><span class="number yellow">2</span>
                       <div class="textTitle">Pick a plan</div>
-                      <div class="text">Monthly Rs 3,500, or pay for 3 months or a full year.</div>
+                      <div class="text">Rs 2,500 a month, or Rs 3,500 a month with cardio.</div>
                     </div>
                     <div class="usp"><span class="number green">3</span>
                       <div class="textTitle">Start training</div>
@@ -317,20 +317,23 @@
                     <h2 class="normalTitle">Pick a plan.<br> Start today.</h2>
                   </div>
                   <div class="authCards">
-                    <!-- Plans (Rs): monthly 3,500 / 3 months 10,500 / yearly 42,000.
-                         "amount" is a number and shows as "Rs 3,500"; text like "Call" is shown as it is.
-                         The first price below (inside <b data-amount>) is what shows before a plan is clicked. -->
-                    <aside class="planCard" data-card="choice" data-plans="{&quot;free&quot;:{&quot;amount&quot;:3500,&quot;per&quot;:&quot;/ month&quot;,&quot;billed&quot;:&quot;Monthly membership.&quot;},&quot;monthly&quot;:{&quot;amount&quot;:10500,&quot;per&quot;:&quot;/ 3 months&quot;,&quot;billed&quot;:&quot;3 month membership (Rs 3,500 a month).&quot;},&quot;yearly&quot;:{&quot;amount&quot;:42000,&quot;per&quot;:&quot;/ year&quot;,&quot;billed&quot;:&quot;Yearly membership (Rs 3,500 a month).&quot;}}">
-                      <div class="planToggle three" role="radiogroup" aria-label="Plan" data-active="free"><span class="pill" aria-hidden="true"></span><button type="button" role="radio" data-plan="free" aria-checked="true">Monthly</button><button type="button" role="radio" data-plan="monthly" aria-checked="false">3 Months</button><button type="button" role="radio" data-plan="yearly" aria-checked="false">Yearly</button></div>
+                    <!-- Monthly fee (Rs): Gym 2,500 / Gym + Cardio 3,500.
+                         "amount" is a number and shows as "Rs 2,500". The first price below
+                         (inside <b data-amount>) is what shows before a plan is clicked. -->
+                    <aside class="planCard" data-card="choice" data-plans="{&quot;gym&quot;:{&quot;amount&quot;:2500,&quot;per&quot;:&quot;/ month&quot;,&quot;billed&quot;:&quot;Gym membership: weights and strength training.&quot;},&quot;cardio&quot;:{&quot;amount&quot;:3500,&quot;per&quot;:&quot;/ month&quot;,&quot;billed&quot;:&quot;Gym membership with cardio machines.&quot;}}">
+                      <div class="planToggle" role="radiogroup" aria-label="Plan" data-active="gym"><span class="pill" aria-hidden="true"></span><button type="button" role="radio" data-plan="gym" aria-checked="true">Gym</button><button type="button" role="radio" data-plan="cardio" aria-checked="false">Gym + Cardio</button></div>
                       <div class="price" aria-live="polite">
-                        <p class="amount"><b data-amount>Rs 3,500</b><span data-per>/ month</span></p>
-                        <p class="billed" data-billed>Monthly membership.</p>
+                        <p class="amount"><b data-amount>Rs 2,500</b><span data-per>/ month</span></p>
+                        <p class="billed" data-billed>Gym membership: weights and strength training.</p>
                       </div>
-                      <ul class="perks">
+                      <ul class="perks" data-perks="gym">
                         <li><svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 6.2 5 8.6l4.6-5.2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Weights and strength machines</span></li>
-                        <li><svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 6.2 5 8.6l4.6-5.2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Cardio machines</span></li>
-                        <li><svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 6.2 5 8.6l4.6-5.2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Steam bath</span></li>
-                        <li><svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 6.2 5 8.6l4.6-5.2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Sauna</span></li>
+                        <li><svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 6.2 5 8.6l4.6-5.2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Free weights</span></li>
+                        <li><svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 6.2 5 8.6l4.6-5.2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Help from our team</span></li>
+                      </ul>
+                      <ul class="perks" data-perks="cardio" hidden>
+                        <li><svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 6.2 5 8.6l4.6-5.2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Everything in Gym</span></li>
+                        <li><svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 6.2 5 8.6l4.6-5.2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Cardio machines (treadmills and more)</span></li>
                         <li><svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 6.2 5 8.6l4.6-5.2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Help from our team</span></li>
                       </ul>
                     </aside>
@@ -401,7 +404,7 @@
                   {"title": "Weights", "icon": "assets/images/weight-plate.svg", "text": "Machines and free weights for every level."},
                   {"title": "Cardio", "icon": "assets/images/kettlebell.svg", "text": "Treadmills and more to burn calories."},
                   {"title": "Steam bath and sauna", "icon": "assets/images/medicine-ball.svg", "text": "Relax after your workout."},
-                  {"title": "Rs 3,500 a month", "icon": "assets/images/barbell.svg", "text": "Monthly membership."},
+                  {"title": "From Rs 2,500 a month", "icon": "assets/images/barbell.svg", "text": "Rs 3,500 a month with cardio."},
                   {"title": "Call 0321 0365365", "icon": "assets/images/dumbbell.svg", "text": "Fitness 365, Kasur."}
                 ]</script>
               </div>

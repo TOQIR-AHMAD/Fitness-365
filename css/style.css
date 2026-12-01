@@ -1740,7 +1740,7 @@ footer.inview .footerLogo .logo {
   transition: transform .45s cubic-bezier(.65,0,.35,1);
 }
 
-.planCard .planToggle[data-active=yearly] .pill {
+.planCard .planToggle[data-active=cardio] .pill {
   -webkit-transform: translateX(100%);
   -moz-transform: translateX(100%);
   -o-transform: translateX(100%);
@@ -1866,30 +1866,6 @@ footer.inview .footerLogo .logo {
 .planCard .perks li svg {
   width: .875vw;
   height: .875vw;
-}
-
-.planCard .planToggle.three {
-  grid-template-columns: 1fr 1fr 1fr;
-}
-
-.planCard .planToggle.three .pill {
-  width: calc((100% - 0.0625vw * 8) / 3);
-}
-
-.planCard .planToggle.three[data-active=monthly] .pill {
-  -webkit-transform: translateX(100%);
-  -moz-transform: translateX(100%);
-  -o-transform: translateX(100%);
-  -ms-transform: translateX(100%);
-  transform: translateX(100%);
-}
-
-.planCard .planToggle.three[data-active=yearly] .pill {
-  -webkit-transform: translateX(200%);
-  -moz-transform: translateX(200%);
-  -o-transform: translateX(200%);
-  -ms-transform: translateX(200%);
-  transform: translateX(200%);
 }
 
 .planCard {
